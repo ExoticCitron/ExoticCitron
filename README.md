@@ -1,4 +1,3 @@
----
 [![Discord Presence](https://lanyard.cnrad.dev/api/1245114941610922007)](https://discord.com/users/1245114941610922007)
 
 
