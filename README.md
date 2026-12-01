@@ -1,4 +1,3 @@
-[![Discord Presence](https://lanyard.cnrad.dev/api/1245114941610922007)](https://discord.com/users/1245114941610922007)
 
 
 ### 👨‍💻 About Me:
@@ -9,7 +8,7 @@ I am a js, python, typescript and React enthusiast! <img src="https://media.giph
 
 - :zap: In my free time, I make random tools with code and practise ethical hacking.
 
-- :mailbox: How to reach me: Mail me on **exoox1543@mailfence.com** or reach me out on Discord by adding **exoticcitron** [![Discord Badge](https://img.shields.io/badge/-Discord-black?style=flat&logo=Discord&logoColor=blue)](https://discord.com)
+- :mailbox: How to reach me: Mail me on **exoticcitron@proton.me** or reach me out on Discord by adding **exoticcitron** [![Discord Badge](https://img.shields.io/badge/-Discord-black?style=flat&logo=Discord&logoColor=blue)](https://discord.com)
 
 ---
 
@@ -33,4 +32,4 @@ I am a js, python, typescript and React enthusiast! <img src="https://media.giph
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=ExoticCitron&theme=dark&date_format=M%20j%5B%2C%20Y%5D&border=DD23C1&ring=DD11DA)](https://git.io/streak-stats)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ExoticCitron&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+[![Discord Presence](https://lanyard.cnrad.dev/api/1245114941610922007)](https://discord.com/users/1245114941610922007)
